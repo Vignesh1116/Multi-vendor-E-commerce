@@ -1,0 +1,171 @@
+const fs = require('fs');
+
+const categoriesList = [
+  { name: 'Mobile Phones', iconName: 'Smartphone', color: 'text-blue-600 bg-blue-50 border border-blue-100' },
+  { name: 'Computers', iconName: 'Monitor', color: 'text-indigo-600 bg-indigo-50 border border-indigo-100' },
+  { name: 'Fashion', iconName: 'Shirt', color: 'text-pink-600 bg-pink-50 border border-pink-100' },
+  { name: 'Home Appliances', iconName: 'Armchair', color: 'text-green-600 bg-green-50 border border-green-100' },
+  { name: 'Beauty', iconName: 'Sparkles', color: 'text-purple-600 bg-purple-50 border border-purple-100' },
+  { name: 'Sports', iconName: 'Activity', color: 'text-orange-600 bg-orange-50 border border-orange-100' },
+  { name: 'Books', iconName: 'BookOpen', color: 'text-yellow-600 bg-yellow-50 border border-yellow-100' },
+  { name: 'Watches', iconName: 'Watch', color: 'text-gray-600 bg-gray-50 border border-gray-200' },
+  { name: 'Groceries', iconName: 'ShoppingBag', color: 'text-teal-600 bg-teal-50 border border-teal-100' }
+];
+
+const mobileImages = [
+  'https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80',
+  'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80',
+  'https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80',
+  'https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80',
+  'https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80',
+  'https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80',
+  'https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80',
+  'https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80',
+  'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80',
+  'https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80'
+];
+
+const categoryData = {
+  'Mobile Phones': [
+    { name: 'Apple iPhone 15 Pro Max', price: 159900, img: mobileImages[0] },
+    { name: 'Samsung Galaxy S24 Ultra', price: 129999, img: mobileImages[1] },
+    { name: 'Google Pixel 8 Pro', price: 106999, img: mobileImages[2] },
+    { name: 'OnePlus 12 5G', price: 64999, img: mobileImages[3] },
+    { name: 'Xiaomi 14 Ultra', price: 99999, img: mobileImages[4] },
+    { name: 'Vivo X100 Pro', price: 89999, img: mobileImages[5] },
+    { name: 'iQOO 12 5G', price: 52999, img: mobileImages[6] },
+    { name: 'Motorola Edge 50 Pro', price: 31999, img: mobileImages[7] },
+    { name: 'Nothing Phone (2a)', price: 23999, img: mobileImages[8] },
+    { name: 'Poco X6 Pro', price: 25999, img: mobileImages[9] }
+  ],
+  'Computers': [
+    { name: 'Apple MacBook Pro M3 Max 14"', price: 250000, img: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80' },
+    { name: 'Dell XPS 15', price: 180000, img: 'https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=600&q=80' },
+    { name: 'Asus ROG Zephyrus G14', price: 140000, img: 'https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600&q=80' },
+    { name: 'Lenovo ThinkPad X1 Carbon', price: 160000, img: 'https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&q=80' },
+    { name: 'HP Spectre x360', price: 130000, img: 'https://images.unsplash.com/photo-1544731612-de7f96afe55f?w=600&q=80' },
+    { name: 'Razer Blade 15', price: 220000, img: 'https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=600&q=80' },
+    { name: 'LG Gram 17', price: 120000, img: 'https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=600&q=80' },
+    { name: 'Apple Mac mini M2 Pro', price: 129900, img: 'https://images.unsplash.com/photo-1618424181497-157f25b6ce5e?w=600&q=80' },
+    { name: 'Samsung Odyssey G9 Monitor', price: 150000, img: 'https://images.unsplash.com/photo-1585792180666-f7347c490ee2?w=600&q=80' },
+    { name: 'Corsair K95 RGB Keyboard', price: 16000, img: 'https://images.unsplash.com/photo-1595225476474-87563907a212?w=600&q=80' }
+  ],
+  'Fashion': [
+    { name: 'Nike Air Max 270 React', price: 12500, img: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80' },
+    { name: 'Levi\'s 501 Original Fit Jeans', price: 3500, img: 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80' },
+    { name: 'Adidas Ultraboost 1.0', price: 15000, img: 'https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=600&q=80' },
+    { name: 'Ray-Ban Classic Aviator', price: 8500, img: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80' },
+    { name: 'Gucci Leather Belt', price: 35000, img: 'https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=600&q=80' },
+    { name: 'Puma Essentials Hoodie', price: 2500, img: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80' },
+    { name: 'Rolex Submariner Watch', price: 850000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'Zara Checked Blazer', price: 7500, img: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80' },
+    { name: 'Converse Chuck Taylor All Star', price: 4000, img: 'https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80' },
+    { name: 'Vans Old Skool Sneakers', price: 5000, img: 'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&q=80' }
+  ],
+  'Home Appliances': [
+    { name: 'Dyson V15 Detect Absolute', price: 58000, img: 'https://images.unsplash.com/photo-1558317374-067fb5f30001?w=600&q=80' },
+    { name: 'KitchenAid Artisan Stand Mixer', price: 45000, img: 'https://images.unsplash.com/photo-1593077759247-f5298a0c6488?w=600&q=80' },
+    { name: 'Nespresso Vertuo Plus', price: 15000, img: 'https://images.unsplash.com/photo-1517088455889-bfa75135712c?w=600&q=80' },
+    { name: 'LG 8kg Front Load Washing Machine', price: 35000, img: 'https://images.unsplash.com/photo-1626806787426-5910811b6325?w=600&q=80' },
+    { name: 'Philips Airfryer XXL', price: 12000, img: 'https://images.unsplash.com/photo-1622323869036-7c9bc223cf59?w=600&q=80' },
+    { name: 'Samsung Double Door Refrigerator', price: 45000, img: 'https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=600&q=80' },
+    { name: 'iRobot Roomba j7+', price: 75000, img: 'https://images.unsplash.com/photo-1589835749419-74e89e3a39e3?w=600&q=80' },
+    { name: 'Ninja Professional Blender', price: 14000, img: 'https://images.unsplash.com/photo-1585237887754-3c66f5d6fbb5?w=600&q=80' },
+    { name: 'Daikin 1.5 Ton Split AC', price: 40000, img: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=600&q=80' },
+    { name: 'Panasonic Microwave Oven', price: 8000, img: 'https://images.unsplash.com/photo-1588147608226-c56788db12da?w=600&q=80' }
+  ],
+  'Beauty': [
+    { name: 'Estee Lauder Advanced Night Repair', price: 8500, img: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&q=80' },
+    { name: 'MAC Ruby Woo Lipstick', price: 1800, img: 'https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600&q=80' },
+    { name: 'Chanel No. 5 Perfume', price: 15000, img: 'https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600&q=80' },
+    { name: 'Dyson Airwrap Styler', price: 45000, img: 'https://images.unsplash.com/photo-1631214500115-598fc2cb8d2d?w=600&q=80' },
+    { name: 'Clinique Moisture Surge', price: 3500, img: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600&q=80' },
+    { name: 'Fenty Beauty Foundation', price: 3200, img: 'https://images.unsplash.com/photo-1599305090598-fe179d501227?w=600&q=80' },
+    { name: 'The Ordinary Niacinamide', price: 800, img: 'https://images.unsplash.com/photo-1629198688000-71f23e745b6e?w=600&q=80' },
+    { name: 'Charlotte Tilbury Magic Cream', price: 7500, img: 'https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=600&q=80' },
+    { name: 'Olaplex No. 7 Bonding Oil', price: 2900, img: 'https://images.unsplash.com/photo-1629367490074-1b3fc14cc338?w=600&q=80' },
+    { name: 'Anastasia Beverly Hills Palette', price: 4500, img: 'https://images.unsplash.com/photo-1512496015851-a1dc8a47781b?w=600&q=80' }
+  ],
+  'Sports': [
+    { name: 'Spalding NBA Official Basketball', price: 4000, img: 'https://images.unsplash.com/photo-1519861531473-9200262188bf?w=600&q=80' },
+    { name: 'Yonex Astrox 99 Badminton Racket', price: 15000, img: 'https://images.unsplash.com/photo-1611689342806-0863700ce6e4?w=600&q=80' },
+    { name: 'Fitbit Charge 6', price: 14000, img: 'https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=600&q=80' },
+    { name: 'Adidas FIFA World Cup Ball', price: 3500, img: 'https://images.unsplash.com/photo-1614632537190-23e4146777db?w=600&q=80' },
+    { name: 'Lululemon Yoga Mat', price: 6000, img: 'https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&q=80' },
+    { name: 'Bowflex SelectTech Dumbbells', price: 35000, img: 'https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80' },
+    { name: 'Garmin Forerunner 945', price: 45000, img: 'https://images.unsplash.com/photo-1508380702597-707c1b00695c?w=600&q=80' },
+    { name: 'Under Armour Gym Bag', price: 3000, img: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80' },
+    { name: 'Everlast Boxing Gloves', price: 2500, img: 'https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?w=600&q=80' },
+    { name: 'Speedo Swimming Goggles', price: 1500, img: 'https://images.unsplash.com/photo-1621575837682-1cbfb9dffeb3?w=600&q=80' }
+  ],
+  'Books': [
+    { name: 'Atomic Habits by James Clear', price: 500, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' },
+    { name: 'The Psychology of Money', price: 400, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' },
+    { name: 'Rich Dad Poor Dad', price: 350, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' },
+    { name: 'Sapiens by Yuval Noah Harari', price: 600, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' },
+    { name: 'Thinking, Fast and Slow', price: 550, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' },
+    { name: 'The 48 Laws of Power', price: 700, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' },
+    { name: 'Deep Work by Cal Newport', price: 450, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' },
+    { name: 'Dune by Frank Herbert', price: 800, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' },
+    { name: 'Project Hail Mary', price: 750, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' },
+    { name: 'The Alchemist', price: 300, img: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80' }
+  ],
+  'Watches': [
+    { name: 'Casio G-Shock', price: 8000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'Seiko 5 Automatic', price: 15000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'Tissot PRX', price: 35000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'Omega Speedmaster', price: 500000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'TAG Heuer Carrera', price: 300000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'Citizen Eco-Drive', price: 20000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'Fossil Grant Chronograph', price: 12000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'Timex Weekender', price: 3500, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'Rolex Daytona', price: 1500000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' },
+    { name: 'Patek Philippe Nautilus', price: 5000000, img: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80' }
+  ],
+  'Groceries': [
+    { name: 'Organic Almonds (1kg)', price: 1200, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' },
+    { name: 'Whole Wheat Pasta', price: 150, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' },
+    { name: 'Extra Virgin Olive Oil', price: 800, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' },
+    { name: 'Quinoa (500g)', price: 300, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' },
+    { name: 'Green Tea Bags', price: 250, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' },
+    { name: 'Organic Honey (500g)', price: 450, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' },
+    { name: 'Peanut Butter (Crunchy)', price: 350, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' },
+    { name: 'Rolled Oats (1kg)', price: 200, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' },
+    { name: 'Basmati Rice (5kg)', price: 850, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' },
+    { name: 'Dark Chocolate (70%)', price: 180, img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80' }
+  ]
+};
+
+let products = [];
+let idCounter = 1;
+
+for (const [catName, items] of Object.entries(categoryData)) {
+  items.forEach(item => {
+    
+    // As requested: "add 10 images to that category" (Mobile Phones).
+    // I will attach the 10 mobile images as an array to all mobile phones so the PDP shows a rich gallery.
+    let images = [];
+    if (catName === 'Mobile Phones') {
+      images = mobileImages.map(url => ({ url }));
+    } else {
+      images = [{ url: item.img }];
+    }
+
+    products.push({
+      _id: String(idCounter++),
+      name: item.name,
+      price: item.price,
+      images: images,
+      category: catName,
+      rating: (4 + Math.random()).toFixed(1),
+      numReviews: Math.floor(Math.random() * 500) + 10,
+      description: 'This is a premium product in the ' + catName + ' category. Built with high quality materials and designed to provide an excellent experience.',
+      features: ['High durability', 'Premium materials', '1 Year Warranty', 'Free Delivery']
+    });
+  });
+}
+
+const fileContent = \`export const mockProducts = \${JSON.stringify(products, null, 2)};\n\nexport const categories = \${JSON.stringify(categoriesList, null, 2)};\n\`;
+
+fs.writeFileSync('./src/data/mockData.js', fileContent);
+console.log('Successfully generated 90 products!');
