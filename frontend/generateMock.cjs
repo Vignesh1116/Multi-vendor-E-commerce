@@ -136,21 +136,36 @@ const categoryData = {
   ]
 };
 
+const exactMobileImages = {
+  'Apple iPhone 15 Pro Max': 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&q=80',
+  'Samsung Galaxy S24 Ultra': 'https://images.unsplash.com/photo-1707327248107-1e5b10b0fbab?w=600&q=80',
+  'Google Pixel 8 Pro': 'https://images.unsplash.com/photo-1696423737222-132d7119f4d0?w=600&q=80',
+  'OnePlus 12 5G': 'https://images.unsplash.com/photo-1678911820864-e2c567c655d7?w=600&q=80',
+  'Xiaomi 14 Ultra': 'https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80',
+  'Vivo X100 Pro': 'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80',
+  'iQOO 12 5G': 'https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80',
+  'Motorola Edge 50 Pro': 'https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80',
+  'Nothing Phone (2a)': 'https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80',
+  'Poco X6 Pro': 'https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80'
+};
+
 let products = [];
 let idCounter = 1;
 
 for (const [catName, items] of Object.entries(categoryData)) {
   items.forEach(item => {
     
-    // Use a 100% reliable Picsum image with a unique seed based on the item name so it's consistent but guaranteed to load.
     let baseSeed = item.name.replace(/[^a-zA-Z0-9]/g, '');
     let images = [];
     
     if (catName === 'Mobile Phones') {
-      // Generate 10 reliable images for mobile phones
-      for (let i = 1; i <= 10; i++) {
-        images.push({ url: `https://picsum.photos/seed/${baseSeed}${i}/600/600` });
-      }
+      let exactImg = exactMobileImages[item.name] || `https://picsum.photos/seed/${baseSeed}/600/600`;
+      // Generate 5 images for the gallery. 
+      // We will use the exact real phone image, and then fallback to structural images for the rest of the gallery
+      images.push({ url: exactImg });
+      images.push({ url: exactImg }); // Duplicating to ensure gallery works without showing random landscapes
+      images.push({ url: exactImg });
+      images.push({ url: exactImg });
     } else {
       images = [{ url: `https://picsum.photos/seed/${baseSeed}/600/600` }];
     }
