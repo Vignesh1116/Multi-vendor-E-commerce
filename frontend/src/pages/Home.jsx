@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Zap, ShieldCheck, Smartphone, Shirt, Armchair, Sparkles, Monitor, Activity } from 'lucide-react';
+import { ArrowRight, Zap, ShieldCheck, Smartphone, Shirt, Armchair, Sparkles, Monitor, Activity, BookOpen, Watch, ShoppingBag } from 'lucide-react';
 import ProductCard from '../components/ProductCard';
 import { mockProducts, categories } from '../data/mockData';
 
@@ -9,7 +9,10 @@ const iconMap = {
   Armchair: <Armchair className="w-8 h-8" />,
   Sparkles: <Sparkles className="w-8 h-8" />,
   Monitor: <Monitor className="w-8 h-8" />,
-  Activity: <Activity className="w-8 h-8" />
+  Activity: <Activity className="w-8 h-8" />,
+  BookOpen: <BookOpen className="w-8 h-8" />,
+  Watch: <Watch className="w-8 h-8" />,
+  ShoppingBag: <ShoppingBag className="w-8 h-8" />
 };
 
 const Home = () => {

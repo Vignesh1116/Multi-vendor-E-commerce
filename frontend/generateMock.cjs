@@ -165,7 +165,7 @@ for (const [catName, items] of Object.entries(categoryData)) {
   });
 }
 
-const fileContent = \`export const mockProducts = \${JSON.stringify(products, null, 2)};\n\nexport const categories = \${JSON.stringify(categoriesList, null, 2)};\n\`;
+const fileContent = `export const mockProducts = ${JSON.stringify(products, null, 2)};\n\nexport const categories = ${JSON.stringify(categoriesList, null, 2)};\n`;
 
 fs.writeFileSync('./src/data/mockData.js', fileContent);
 console.log('Successfully generated 90 products!');
