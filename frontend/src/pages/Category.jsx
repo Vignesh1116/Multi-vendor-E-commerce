@@ -14,17 +14,17 @@ const Category = () => {
   return (
     <div className="py-8">
       {/* Header */}
-      <div className="bg-gradient-to-r from-indigo-50 to-purple-50 rounded-3xl p-8 mb-8 border border-indigo-100 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div className="bg-white rounded border border-gray-200 p-6 mb-8 flex flex-col md:flex-row justify-between items-center gap-4 shadow-sm">
         <div>
-          <Link to="/" className="inline-flex items-center text-sm font-medium text-indigo-600 hover:text-indigo-800 mb-4 transition">
+          <Link to="/" className="inline-flex items-center text-sm font-medium text-blue-600 hover:underline mb-2 transition">
             <ArrowLeft className="w-4 h-4 mr-1" /> Back to Home
           </Link>
-          <h1 className="text-4xl font-extrabold text-gray-900 capitalize">{name}</h1>
-          <p className="text-gray-500 mt-2">Showing {filteredProducts.length} products in this category</p>
+          <h1 className="text-2xl font-bold text-gray-900 capitalize">{name}</h1>
+          <p className="text-sm text-gray-500 mt-1">Showing {filteredProducts.length} products in this category</p>
         </div>
         
-        <button className="bg-white border border-gray-200 px-6 py-3 rounded-full flex items-center gap-2 font-medium text-gray-700 hover:border-indigo-300 hover:text-indigo-700 transition shadow-sm">
-          <Filter className="w-4 h-4" /> Filter
+        <button className="bg-white border border-gray-300 px-4 py-2 rounded flex items-center gap-2 font-medium text-gray-700 hover:bg-gray-50 transition shadow-sm text-sm">
+          <Filter className="w-4 h-4" /> Filter & Sort
         </button>
       </div>
 

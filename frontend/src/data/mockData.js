@@ -81,10 +81,10 @@ export const mockProducts = [
 ];
 
 export const categories = [
-  { name: 'Electronics', icon: '📱', color: 'bg-blue-100 text-blue-600' },
-  { name: 'Fashion', icon: '👕', color: 'bg-pink-100 text-pink-600' },
-  { name: 'Home Appliances', icon: '🛋️', color: 'bg-green-100 text-green-600' },
-  { name: 'Beauty', icon: '✨', color: 'bg-purple-100 text-purple-600' },
-  { name: 'Computers', icon: '💻', color: 'bg-indigo-100 text-indigo-600' },
-  { name: 'Sports', icon: '⚽', color: 'bg-orange-100 text-orange-600' },
+  { name: 'Electronics', iconName: 'Smartphone', color: 'text-blue-600 bg-blue-50 border border-blue-100' },
+  { name: 'Fashion', iconName: 'Shirt', color: 'text-pink-600 bg-pink-50 border border-pink-100' },
+  { name: 'Home Appliances', iconName: 'Armchair', color: 'text-green-600 bg-green-50 border border-green-100' },
+  { name: 'Beauty', iconName: 'Sparkles', color: 'text-purple-600 bg-purple-50 border border-purple-100' },
+  { name: 'Computers', iconName: 'Monitor', color: 'text-indigo-600 bg-indigo-50 border border-indigo-100' },
+  { name: 'Sports', iconName: 'Activity', color: 'text-orange-600 bg-orange-50 border border-orange-100' },
 ];

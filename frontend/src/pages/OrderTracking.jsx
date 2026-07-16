@@ -33,27 +33,25 @@ const OrderTracking = () => {
 
   return (
     <div className="max-w-4xl mx-auto py-12 px-4 sm:px-6 lg:px-8 min-h-[70vh]">
-      <div className="text-center mb-12">
-        <h1 className="text-3xl font-extrabold text-gray-900 tracking-tight mb-4">Track Your Order</h1>
-        <p className="text-gray-500">Enter your order ID below to get real-time status updates.</p>
+      <div className="text-center mb-10">
+        <h1 className="text-3xl font-bold text-gray-900 tracking-tight mb-2">Track Your Order</h1>
+        <p className="text-sm text-gray-500">Enter your order ID below to get real-time status updates.</p>
       </div>
 
-      <div className="bg-white rounded-3xl shadow-lg border border-gray-100 p-8 mb-12 backdrop-blur-xl relative overflow-hidden">
-        <div className="absolute -top-32 -right-32 w-64 h-64 bg-indigo-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10"></div>
-        
-        <form onSubmit={handleSearch} className="relative z-10 flex flex-col sm:flex-row gap-4 max-w-2xl mx-auto">
+      <div className="bg-white rounded shadow-sm border border-gray-200 p-8 mb-10">
+        <form onSubmit={handleSearch} className="flex flex-col sm:flex-row gap-4 max-w-2xl mx-auto">
           <input
             type="text"
             value={orderId}
             onChange={(e) => setOrderId(e.target.value)}
             placeholder="e.g. ORD-8932-XYZ"
-            className="flex-1 pl-4 pr-3 py-4 border border-gray-200 rounded-xl leading-5 bg-gray-50 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 sm:text-base transition"
+            className="flex-1 px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-1 focus:ring-blue-500 sm:text-sm"
             required
           />
           <button
             type="submit"
             disabled={isSearching}
-            className="px-8 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold rounded-xl shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5 flex items-center justify-center disabled:opacity-70 disabled:cursor-not-allowed"
+            className="px-8 py-3 bg-gray-900 text-white font-bold rounded hover:bg-gray-800 transition flex items-center justify-center disabled:opacity-70 disabled:cursor-not-allowed"
           >
             {isSearching ? 'Searching...' : 'Track Order'}
           </button>
