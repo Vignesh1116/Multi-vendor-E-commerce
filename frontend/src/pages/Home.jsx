@@ -1,53 +1,7 @@
-import { ArrowRight, Zap, ShieldCheck, Truck } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, Zap, ShieldCheck } from 'lucide-react';
 import ProductCard from '../components/ProductCard';
-
-const mockProducts = [
-  {
-    _id: '1',
-    name: 'Sony WH-1000XM5 Wireless Headphones',
-    price: 348.00,
-    images: [{ url: 'https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=600&q=80' }],
-    category: 'Electronics',
-    rating: 4.8,
-    numReviews: 324
-  },
-  {
-    _id: '2',
-    name: 'Apple MacBook Pro M3 Max 14"',
-    price: 3199.00,
-    images: [{ url: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80' }],
-    category: 'Computers',
-    rating: 4.9,
-    numReviews: 128
-  },
-  {
-    _id: '3',
-    name: 'Nike Air Max 270 React',
-    price: 150.00,
-    images: [{ url: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80' }],
-    category: 'Fashion',
-    rating: 4.6,
-    numReviews: 89
-  },
-  {
-    _id: '4',
-    name: 'Dyson V15 Detect Absolute',
-    price: 699.99,
-    images: [{ url: 'https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=600&q=80' }],
-    category: 'Home Appliances',
-    rating: 4.7,
-    numReviews: 256
-  }
-];
-
-const categories = [
-  { name: 'Electronics', icon: '📱', color: 'bg-blue-100 text-blue-600' },
-  { name: 'Fashion', icon: '👕', color: 'bg-pink-100 text-pink-600' },
-  { name: 'Home & Garden', icon: '🛋️', color: 'bg-green-100 text-green-600' },
-  { name: 'Beauty', icon: '✨', color: 'bg-purple-100 text-purple-600' },
-  { name: 'Sports', icon: '⚽', color: 'bg-orange-100 text-orange-600' },
-  { name: 'Toys', icon: '🧸', color: 'bg-yellow-100 text-yellow-600' },
-];
+import { mockProducts, categories } from '../data/mockData';
 
 const Home = () => {
   return (
@@ -101,12 +55,12 @@ const Home = () => {
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
           {categories.map((cat, idx) => (
-            <div key={idx} className="bg-white rounded-2xl p-6 flex flex-col items-center justify-center cursor-pointer shadow-sm border border-gray-100 hover:shadow-md hover:border-indigo-100 transition transform hover:-translate-y-1">
+            <Link to={`/category/${cat.name}`} key={idx} className="bg-white rounded-2xl p-6 flex flex-col items-center justify-center cursor-pointer shadow-sm border border-gray-100 hover:shadow-md hover:border-indigo-100 transition transform hover:-translate-y-1">
               <div className={`w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-3 ${cat.color}`}>
                 {cat.icon}
               </div>
-              <span className="font-semibold text-gray-800">{cat.name}</span>
-            </div>
+              <span className="font-semibold text-gray-800 text-center">{cat.name}</span>
+            </Link>
           ))}
         </div>
       </section>

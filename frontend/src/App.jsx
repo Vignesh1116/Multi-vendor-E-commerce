@@ -6,6 +6,8 @@ import Register from './pages/Register';
 import Home from './pages/Home';
 import Cart from './pages/Cart';
 import OrderTracking from './pages/OrderTracking';
+import Category from './pages/Category';
+import ProductDetail from './pages/ProductDetail';
 
 const App = () => {
   return (
@@ -19,6 +21,8 @@ const App = () => {
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
             <Route path="/track-order" element={<OrderTracking />} />
+            <Route path="/category/:name" element={<Category />} />
+            <Route path="/product/:id" element={<ProductDetail />} />
           </Routes>
         </main>
         <Footer />
