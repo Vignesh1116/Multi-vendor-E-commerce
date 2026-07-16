@@ -1,7 +1,10 @@
 import { Link } from 'react-router-dom';
-import { ShoppingCart, User, Search, Menu } from 'lucide-react';
+import { ShoppingCart, User, Search, Menu, Package } from 'lucide-react';
+import { useSelector } from 'react-redux';
 
 const Navbar = () => {
+  const { cartTotalQuantity } = useSelector(state => state.cart);
+
   return (
     <nav className="sticky top-0 z-50 backdrop-blur-md bg-white/70 border-b border-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -30,11 +33,18 @@ const Navbar = () => {
           </div>
 
           <div className="flex items-center gap-4 md:gap-6">
+            <Link to="/track-order" className="hidden md:flex items-center gap-1 text-gray-500 hover:text-indigo-600 transition">
+              <Package className="h-5 w-5" />
+              <span className="font-medium text-sm">Track Order</span>
+            </Link>
+            
             <Link to="/cart" className="text-gray-500 hover:text-indigo-600 transition relative">
               <ShoppingCart className="h-6 w-6" />
-              <span className="absolute -top-2 -right-2 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-white transform bg-indigo-600 rounded-full">
-                0
-              </span>
+              {cartTotalQuantity > 0 && (
+                <span className="absolute -top-2 -right-2 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-white transform bg-indigo-600 rounded-full">
+                  {cartTotalQuantity}
+                </span>
+              )}
             </Link>
             
             <Link to="/login" className="hidden md:flex items-center gap-2 text-gray-500 hover:text-indigo-600 transition">
