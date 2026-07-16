@@ -17,6 +17,7 @@ const ProductCard = ({ product }) => {
         <img 
           src={product.images[0]?.url || 'https://via.placeholder.com/400'} 
           alt={product.name} 
+          onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x600/eeeeee/999999?text=Product'; }}
           className="w-full h-full object-contain p-4 mix-blend-multiply group-hover:scale-105 transition duration-500"
         />
         {/* Mock discount tag */}

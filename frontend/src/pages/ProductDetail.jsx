@@ -49,6 +49,7 @@ const ProductDetail = () => {
             <img 
               src={product.images[mainImage]?.url || product.images[0]?.url} 
               alt={product.name} 
+              onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x600/eeeeee/999999?text=Product'; }}
               className="max-w-full max-h-full object-contain"
             />
           </div>
@@ -58,9 +59,14 @@ const ProductDetail = () => {
                 <button 
                   key={idx}
                   onClick={() => setMainImage(idx)}
-                  className={`w-16 h-16 border ${mainImage === idx ? 'border-blue-500 shadow-sm' : 'border-gray-200 hover:border-gray-300'} flex items-center justify-center p-1 bg-white`}
+                  className={`w-16 h-16 flex-shrink-0 border ${mainImage === idx ? 'border-blue-500 shadow-sm' : 'border-gray-200 hover:border-gray-300'} flex items-center justify-center p-1 bg-white`}
                 >
-                  <img src={img.url} alt="thumbnail" className="max-w-full max-h-full object-contain" />
+                  <img 
+                    src={img.url} 
+                    alt="thumbnail" 
+                    onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x600/eeeeee/999999?text=Product'; }}
+                    className="max-w-full max-h-full object-contain" 
+                  />
                 </button>
               ))}
             </div>
