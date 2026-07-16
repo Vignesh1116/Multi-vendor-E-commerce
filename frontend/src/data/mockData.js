@@ -5,39 +5,39 @@ export const mockProducts = [
     "price": 159900,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleiPhone15ProMax10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.4",
-    "numReviews": 189,
+    "rating": "4.7",
+    "numReviews": 213,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -52,39 +52,39 @@ export const mockProducts = [
     "price": 129999,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungGalaxyS24Ultra10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.2",
-    "numReviews": 83,
+    "rating": "4.9",
+    "numReviews": 190,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -99,39 +99,39 @@ export const mockProducts = [
     "price": 106999,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/GooglePixel8Pro10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.5",
-    "numReviews": 238,
+    "rating": "4.1",
+    "numReviews": 151,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -146,39 +146,39 @@ export const mockProducts = [
     "price": 64999,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/OnePlus125G10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.3",
-    "numReviews": 82,
+    "rating": "5.0",
+    "numReviews": 121,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -193,39 +193,39 @@ export const mockProducts = [
     "price": 99999,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/Xiaomi14Ultra10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.4",
-    "numReviews": 165,
+    "rating": "4.9",
+    "numReviews": 396,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -240,39 +240,39 @@ export const mockProducts = [
     "price": 89999,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/VivoX100Pro10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.4",
-    "numReviews": 393,
+    "rating": "4.2",
+    "numReviews": 65,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -287,39 +287,39 @@ export const mockProducts = [
     "price": 52999,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/iQOO125G10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.8",
-    "numReviews": 359,
+    "rating": "4.7",
+    "numReviews": 363,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -334,39 +334,39 @@ export const mockProducts = [
     "price": 31999,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/MotorolaEdge50Pro10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.2",
-    "numReviews": 491,
+    "rating": "4.7",
+    "numReviews": 234,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -381,39 +381,39 @@ export const mockProducts = [
     "price": 23999,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/NothingPhone2a10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.5",
-    "numReviews": 332,
+    "rating": "4.9",
+    "numReviews": 39,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -428,39 +428,39 @@ export const mockProducts = [
     "price": 25999,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598327105666-5b89351cb31b?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro1/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro2/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1533228100845-08145b01de14?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro3/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1544228823-3801f4c7d032?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro4/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro5/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro6/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro7/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1601784551446-20c9e07cd565?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro8/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro9/600/600"
       },
       {
-        "url": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80"
+        "url": "https://picsum.photos/seed/PocoX6Pro10/600/600"
       }
     ],
     "category": "Mobile Phones",
-    "rating": "4.4",
-    "numReviews": 373,
+    "rating": "4.6",
+    "numReviews": 359,
     "description": "This is a premium product in the Mobile Phones category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -475,12 +475,12 @@ export const mockProducts = [
     "price": 250000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleMacBookProM3Max14/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "4.8",
-    "numReviews": 20,
+    "rating": "4.1",
+    "numReviews": 117,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -495,12 +495,12 @@ export const mockProducts = [
     "price": 180000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=600&q=80"
+        "url": "https://picsum.photos/seed/DellXPS15/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "4.0",
-    "numReviews": 451,
+    "rating": "4.7",
+    "numReviews": 197,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -515,12 +515,12 @@ export const mockProducts = [
     "price": 140000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600&q=80"
+        "url": "https://picsum.photos/seed/AsusROGZephyrusG14/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "4.0",
-    "numReviews": 158,
+    "rating": "4.2",
+    "numReviews": 445,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -535,12 +535,12 @@ export const mockProducts = [
     "price": 160000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&q=80"
+        "url": "https://picsum.photos/seed/LenovoThinkPadX1Carbon/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "5.0",
-    "numReviews": 84,
+    "rating": "4.4",
+    "numReviews": 163,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -555,12 +555,12 @@ export const mockProducts = [
     "price": 130000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1544731612-de7f96afe55f?w=600&q=80"
+        "url": "https://picsum.photos/seed/HPSpectrex360/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "4.1",
-    "numReviews": 109,
+    "rating": "4.9",
+    "numReviews": 391,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -575,12 +575,12 @@ export const mockProducts = [
     "price": 220000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=600&q=80"
+        "url": "https://picsum.photos/seed/RazerBlade15/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "4.5",
-    "numReviews": 114,
+    "rating": "4.9",
+    "numReviews": 501,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -595,12 +595,12 @@ export const mockProducts = [
     "price": 120000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=600&q=80"
+        "url": "https://picsum.photos/seed/LGGram17/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "4.1",
-    "numReviews": 332,
+    "rating": "4.6",
+    "numReviews": 74,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -615,12 +615,12 @@ export const mockProducts = [
     "price": 129900,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1618424181497-157f25b6ce5e?w=600&q=80"
+        "url": "https://picsum.photos/seed/AppleMacminiM2Pro/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "4.5",
-    "numReviews": 274,
+    "rating": "4.1",
+    "numReviews": 470,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -635,12 +635,12 @@ export const mockProducts = [
     "price": 150000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungOdysseyG9Monitor/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "4.3",
-    "numReviews": 310,
+    "rating": "5.0",
+    "numReviews": 83,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -655,12 +655,12 @@ export const mockProducts = [
     "price": 16000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=600&q=80"
+        "url": "https://picsum.photos/seed/CorsairK95RGBKeyboard/600/600"
       }
     ],
     "category": "Computers",
-    "rating": "5.0",
-    "numReviews": 457,
+    "rating": "4.1",
+    "numReviews": 444,
     "description": "This is a premium product in the Computers category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -675,12 +675,12 @@ export const mockProducts = [
     "price": 12500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80"
+        "url": "https://picsum.photos/seed/NikeAirMax270React/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.8",
-    "numReviews": 389,
+    "rating": "4.3",
+    "numReviews": 507,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -695,12 +695,12 @@ export const mockProducts = [
     "price": 3500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80"
+        "url": "https://picsum.photos/seed/Levis501OriginalFitJeans/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.4",
-    "numReviews": 380,
+    "rating": "4.7",
+    "numReviews": 509,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -715,12 +715,12 @@ export const mockProducts = [
     "price": 15000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=600&q=80"
+        "url": "https://picsum.photos/seed/AdidasUltraboost10/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.0",
-    "numReviews": 349,
+    "rating": "4.9",
+    "numReviews": 19,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -735,12 +735,12 @@ export const mockProducts = [
     "price": 8500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80"
+        "url": "https://picsum.photos/seed/RayBanClassicAviator/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.6",
-    "numReviews": 271,
+    "rating": "4.7",
+    "numReviews": 227,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -755,12 +755,12 @@ export const mockProducts = [
     "price": 35000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=600&q=80"
+        "url": "https://picsum.photos/seed/GucciLeatherBelt/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.9",
-    "numReviews": 279,
+    "rating": "4.0",
+    "numReviews": 155,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -775,12 +775,12 @@ export const mockProducts = [
     "price": 2500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80"
+        "url": "https://picsum.photos/seed/PumaEssentialsHoodie/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.4",
-    "numReviews": 17,
+    "rating": "4.9",
+    "numReviews": 320,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -795,12 +795,12 @@ export const mockProducts = [
     "price": 850000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/RolexSubmarinerWatch/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.9",
-    "numReviews": 138,
+    "rating": "4.7",
+    "numReviews": 437,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -815,12 +815,12 @@ export const mockProducts = [
     "price": 7500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80"
+        "url": "https://picsum.photos/seed/ZaraCheckedBlazer/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.7",
-    "numReviews": 149,
+    "rating": "4.0",
+    "numReviews": 254,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -835,12 +835,12 @@ export const mockProducts = [
     "price": 4000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80"
+        "url": "https://picsum.photos/seed/ConverseChuckTaylorAllStar/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.2",
-    "numReviews": 461,
+    "rating": "4.4",
+    "numReviews": 214,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -855,12 +855,12 @@ export const mockProducts = [
     "price": 5000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&q=80"
+        "url": "https://picsum.photos/seed/VansOldSkoolSneakers/600/600"
       }
     ],
     "category": "Fashion",
-    "rating": "4.4",
-    "numReviews": 416,
+    "rating": "4.0",
+    "numReviews": 136,
     "description": "This is a premium product in the Fashion category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -875,12 +875,12 @@ export const mockProducts = [
     "price": 58000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=600&q=80"
+        "url": "https://picsum.photos/seed/DysonV15DetectAbsolute/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.7",
-    "numReviews": 117,
+    "rating": "4.9",
+    "numReviews": 435,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -895,12 +895,12 @@ export const mockProducts = [
     "price": 45000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1593077759247-f5298a0c6488?w=600&q=80"
+        "url": "https://picsum.photos/seed/KitchenAidArtisanStandMixer/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.4",
-    "numReviews": 17,
+    "rating": "4.2",
+    "numReviews": 441,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -915,12 +915,12 @@ export const mockProducts = [
     "price": 15000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1517088455889-bfa75135712c?w=600&q=80"
+        "url": "https://picsum.photos/seed/NespressoVertuoPlus/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.3",
-    "numReviews": 98,
+    "rating": "4.2",
+    "numReviews": 419,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -935,12 +935,12 @@ export const mockProducts = [
     "price": 35000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1626806787426-5910811b6325?w=600&q=80"
+        "url": "https://picsum.photos/seed/LG8kgFrontLoadWashingMachine/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.4",
-    "numReviews": 283,
+    "rating": "4.5",
+    "numReviews": 144,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -955,12 +955,12 @@ export const mockProducts = [
     "price": 12000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1622323869036-7c9bc223cf59?w=600&q=80"
+        "url": "https://picsum.photos/seed/PhilipsAirfryerXXL/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.6",
-    "numReviews": 476,
+    "rating": "4.9",
+    "numReviews": 23,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -975,12 +975,12 @@ export const mockProducts = [
     "price": 45000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=600&q=80"
+        "url": "https://picsum.photos/seed/SamsungDoubleDoorRefrigerator/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.9",
-    "numReviews": 101,
+    "rating": "4.2",
+    "numReviews": 189,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -995,12 +995,12 @@ export const mockProducts = [
     "price": 75000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589835749419-74e89e3a39e3?w=600&q=80"
+        "url": "https://picsum.photos/seed/iRobotRoombaj7/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.6",
-    "numReviews": 156,
+    "rating": "4.7",
+    "numReviews": 508,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1015,12 +1015,12 @@ export const mockProducts = [
     "price": 14000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1585237887754-3c66f5d6fbb5?w=600&q=80"
+        "url": "https://picsum.photos/seed/NinjaProfessionalBlender/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.7",
-    "numReviews": 478,
+    "rating": "4.4",
+    "numReviews": 362,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1035,12 +1035,12 @@ export const mockProducts = [
     "price": 40000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=600&q=80"
+        "url": "https://picsum.photos/seed/Daikin15TonSplitAC/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.1",
-    "numReviews": 144,
+    "rating": "4.8",
+    "numReviews": 211,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1055,12 +1055,12 @@ export const mockProducts = [
     "price": 8000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1588147608226-c56788db12da?w=600&q=80"
+        "url": "https://picsum.photos/seed/PanasonicMicrowaveOven/600/600"
       }
     ],
     "category": "Home Appliances",
-    "rating": "4.7",
-    "numReviews": 154,
+    "rating": "4.2",
+    "numReviews": 33,
     "description": "This is a premium product in the Home Appliances category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1075,12 +1075,12 @@ export const mockProducts = [
     "price": 8500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&q=80"
+        "url": "https://picsum.photos/seed/EsteeLauderAdvancedNightRepair/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.2",
-    "numReviews": 238,
+    "rating": "4.9",
+    "numReviews": 55,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1095,12 +1095,12 @@ export const mockProducts = [
     "price": 1800,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600&q=80"
+        "url": "https://picsum.photos/seed/MACRubyWooLipstick/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.3",
-    "numReviews": 103,
+    "rating": "4.6",
+    "numReviews": 271,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1115,12 +1115,12 @@ export const mockProducts = [
     "price": 15000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600&q=80"
+        "url": "https://picsum.photos/seed/ChanelNo5Perfume/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.9",
-    "numReviews": 374,
+    "rating": "4.7",
+    "numReviews": 214,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1135,12 +1135,12 @@ export const mockProducts = [
     "price": 45000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1631214500115-598fc2cb8d2d?w=600&q=80"
+        "url": "https://picsum.photos/seed/DysonAirwrapStyler/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.9",
-    "numReviews": 310,
+    "rating": "4.4",
+    "numReviews": 387,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1155,12 +1155,12 @@ export const mockProducts = [
     "price": 3500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600&q=80"
+        "url": "https://picsum.photos/seed/CliniqueMoistureSurge/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.3",
-    "numReviews": 368,
+    "rating": "4.4",
+    "numReviews": 457,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1175,12 +1175,12 @@ export const mockProducts = [
     "price": 3200,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1599305090598-fe179d501227?w=600&q=80"
+        "url": "https://picsum.photos/seed/FentyBeautyFoundation/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.5",
-    "numReviews": 345,
+    "rating": "4.7",
+    "numReviews": 154,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1195,12 +1195,12 @@ export const mockProducts = [
     "price": 800,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?w=600&q=80"
+        "url": "https://picsum.photos/seed/TheOrdinaryNiacinamide/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.4",
-    "numReviews": 216,
+    "rating": "4.9",
+    "numReviews": 469,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1215,12 +1215,12 @@ export const mockProducts = [
     "price": 7500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=600&q=80"
+        "url": "https://picsum.photos/seed/CharlotteTilburyMagicCream/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.7",
-    "numReviews": 369,
+    "rating": "4.1",
+    "numReviews": 240,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1235,12 +1235,12 @@ export const mockProducts = [
     "price": 2900,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1629367490074-1b3fc14cc338?w=600&q=80"
+        "url": "https://picsum.photos/seed/OlaplexNo7BondingOil/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.3",
-    "numReviews": 384,
+    "rating": "4.5",
+    "numReviews": 371,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1255,12 +1255,12 @@ export const mockProducts = [
     "price": 4500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1512496015851-a1dc8a47781b?w=600&q=80"
+        "url": "https://picsum.photos/seed/AnastasiaBeverlyHillsPalette/600/600"
       }
     ],
     "category": "Beauty",
-    "rating": "4.6",
-    "numReviews": 73,
+    "rating": "5.0",
+    "numReviews": 493,
     "description": "This is a premium product in the Beauty category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1275,12 +1275,12 @@ export const mockProducts = [
     "price": 4000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=600&q=80"
+        "url": "https://picsum.photos/seed/SpaldingNBAOfficialBasketball/600/600"
       }
     ],
     "category": "Sports",
     "rating": "4.3",
-    "numReviews": 19,
+    "numReviews": 241,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1295,12 +1295,12 @@ export const mockProducts = [
     "price": 15000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1611689342806-0863700ce6e4?w=600&q=80"
+        "url": "https://picsum.photos/seed/YonexAstrox99BadmintonRacket/600/600"
       }
     ],
     "category": "Sports",
-    "rating": "4.7",
-    "numReviews": 134,
+    "rating": "4.4",
+    "numReviews": 407,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1315,12 +1315,12 @@ export const mockProducts = [
     "price": 14000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=600&q=80"
+        "url": "https://picsum.photos/seed/FitbitCharge6/600/600"
       }
     ],
     "category": "Sports",
-    "rating": "4.9",
-    "numReviews": 282,
+    "rating": "4.6",
+    "numReviews": 404,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1335,12 +1335,12 @@ export const mockProducts = [
     "price": 3500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1614632537190-23e4146777db?w=600&q=80"
+        "url": "https://picsum.photos/seed/AdidasFIFAWorldCupBall/600/600"
       }
     ],
     "category": "Sports",
-    "rating": "4.1",
-    "numReviews": 76,
+    "rating": "4.5",
+    "numReviews": 39,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1355,12 +1355,12 @@ export const mockProducts = [
     "price": 6000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&q=80"
+        "url": "https://picsum.photos/seed/LululemonYogaMat/600/600"
       }
     ],
     "category": "Sports",
-    "rating": "4.9",
-    "numReviews": 489,
+    "rating": "4.3",
+    "numReviews": 441,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1375,12 +1375,12 @@ export const mockProducts = [
     "price": 35000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80"
+        "url": "https://picsum.photos/seed/BowflexSelectTechDumbbells/600/600"
       }
     ],
     "category": "Sports",
-    "rating": "4.7",
-    "numReviews": 332,
+    "rating": "4.6",
+    "numReviews": 173,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1395,12 +1395,12 @@ export const mockProducts = [
     "price": 45000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508380702597-707c1b00695c?w=600&q=80"
+        "url": "https://picsum.photos/seed/GarminForerunner945/600/600"
       }
     ],
     "category": "Sports",
-    "rating": "4.0",
-    "numReviews": 124,
+    "rating": "4.3",
+    "numReviews": 178,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1415,12 +1415,12 @@ export const mockProducts = [
     "price": 3000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80"
+        "url": "https://picsum.photos/seed/UnderArmourGymBag/600/600"
       }
     ],
     "category": "Sports",
     "rating": "4.1",
-    "numReviews": 125,
+    "numReviews": 216,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1435,12 +1435,12 @@ export const mockProducts = [
     "price": 2500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?w=600&q=80"
+        "url": "https://picsum.photos/seed/EverlastBoxingGloves/600/600"
       }
     ],
     "category": "Sports",
-    "rating": "4.8",
-    "numReviews": 125,
+    "rating": "4.6",
+    "numReviews": 128,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1455,12 +1455,12 @@ export const mockProducts = [
     "price": 1500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1621575837682-1cbfb9dffeb3?w=600&q=80"
+        "url": "https://picsum.photos/seed/SpeedoSwimmingGoggles/600/600"
       }
     ],
     "category": "Sports",
-    "rating": "4.2",
-    "numReviews": 181,
+    "rating": "4.6",
+    "numReviews": 398,
     "description": "This is a premium product in the Sports category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1475,12 +1475,12 @@ export const mockProducts = [
     "price": 500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/AtomicHabitsbyJamesClear/600/600"
       }
     ],
     "category": "Books",
-    "rating": "4.8",
-    "numReviews": 386,
+    "rating": "4.0",
+    "numReviews": 275,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1495,12 +1495,12 @@ export const mockProducts = [
     "price": 400,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/ThePsychologyofMoney/600/600"
       }
     ],
     "category": "Books",
-    "rating": "4.1",
-    "numReviews": 214,
+    "rating": "4.8",
+    "numReviews": 372,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1515,12 +1515,12 @@ export const mockProducts = [
     "price": 350,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/RichDadPoorDad/600/600"
       }
     ],
     "category": "Books",
-    "rating": "4.8",
-    "numReviews": 66,
+    "rating": "4.5",
+    "numReviews": 255,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1535,12 +1535,12 @@ export const mockProducts = [
     "price": 600,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/SapiensbyYuvalNoahHarari/600/600"
       }
     ],
     "category": "Books",
-    "rating": "4.5",
-    "numReviews": 59,
+    "rating": "4.1",
+    "numReviews": 89,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1555,12 +1555,12 @@ export const mockProducts = [
     "price": 550,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/ThinkingFastandSlow/600/600"
       }
     ],
     "category": "Books",
-    "rating": "5.0",
-    "numReviews": 116,
+    "rating": "4.7",
+    "numReviews": 343,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1575,12 +1575,12 @@ export const mockProducts = [
     "price": 700,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/The48LawsofPower/600/600"
       }
     ],
     "category": "Books",
-    "rating": "4.9",
-    "numReviews": 474,
+    "rating": "4.2",
+    "numReviews": 189,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1595,12 +1595,12 @@ export const mockProducts = [
     "price": 450,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/DeepWorkbyCalNewport/600/600"
       }
     ],
     "category": "Books",
-    "rating": "4.3",
-    "numReviews": 483,
+    "rating": "4.0",
+    "numReviews": 16,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1615,12 +1615,12 @@ export const mockProducts = [
     "price": 800,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/DunebyFrankHerbert/600/600"
       }
     ],
     "category": "Books",
-    "rating": "4.3",
-    "numReviews": 376,
+    "rating": "4.8",
+    "numReviews": 181,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1635,12 +1635,12 @@ export const mockProducts = [
     "price": 750,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/ProjectHailMary/600/600"
       }
     ],
     "category": "Books",
-    "rating": "4.3",
-    "numReviews": 232,
+    "rating": "4.4",
+    "numReviews": 333,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1655,12 +1655,12 @@ export const mockProducts = [
     "price": 300,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+        "url": "https://picsum.photos/seed/TheAlchemist/600/600"
       }
     ],
     "category": "Books",
-    "rating": "4.8",
-    "numReviews": 474,
+    "rating": "4.9",
+    "numReviews": 162,
     "description": "This is a premium product in the Books category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1675,12 +1675,12 @@ export const mockProducts = [
     "price": 8000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/CasioGShock/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.2",
-    "numReviews": 98,
+    "rating": "4.4",
+    "numReviews": 432,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1695,12 +1695,12 @@ export const mockProducts = [
     "price": 15000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/Seiko5Automatic/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.4",
-    "numReviews": 422,
+    "rating": "5.0",
+    "numReviews": 457,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1715,12 +1715,12 @@ export const mockProducts = [
     "price": 35000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/TissotPRX/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.3",
-    "numReviews": 499,
+    "rating": "4.7",
+    "numReviews": 326,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1735,12 +1735,12 @@ export const mockProducts = [
     "price": 500000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/OmegaSpeedmaster/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.5",
-    "numReviews": 314,
+    "rating": "4.9",
+    "numReviews": 79,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1755,12 +1755,12 @@ export const mockProducts = [
     "price": 300000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/TAGHeuerCarrera/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.2",
-    "numReviews": 435,
+    "rating": "4.3",
+    "numReviews": 503,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1775,12 +1775,12 @@ export const mockProducts = [
     "price": 20000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/CitizenEcoDrive/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.5",
-    "numReviews": 126,
+    "rating": "4.0",
+    "numReviews": 204,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1795,12 +1795,12 @@ export const mockProducts = [
     "price": 12000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/FossilGrantChronograph/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.9",
-    "numReviews": 88,
+    "rating": "5.0",
+    "numReviews": 261,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1815,12 +1815,12 @@ export const mockProducts = [
     "price": 3500,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/TimexWeekender/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.6",
-    "numReviews": 94,
+    "rating": "4.7",
+    "numReviews": 247,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1835,12 +1835,12 @@ export const mockProducts = [
     "price": 1500000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/RolexDaytona/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.6",
-    "numReviews": 219,
+    "rating": "4.4",
+    "numReviews": 472,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1855,12 +1855,12 @@ export const mockProducts = [
     "price": 5000000,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80"
+        "url": "https://picsum.photos/seed/PatekPhilippeNautilus/600/600"
       }
     ],
     "category": "Watches",
-    "rating": "4.5",
-    "numReviews": 455,
+    "rating": "5.0",
+    "numReviews": 10,
     "description": "This is a premium product in the Watches category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1875,12 +1875,12 @@ export const mockProducts = [
     "price": 1200,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/OrganicAlmonds1kg/600/600"
       }
     ],
     "category": "Groceries",
-    "rating": "4.4",
-    "numReviews": 421,
+    "rating": "4.5",
+    "numReviews": 450,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1895,12 +1895,12 @@ export const mockProducts = [
     "price": 150,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/WholeWheatPasta/600/600"
       }
     ],
     "category": "Groceries",
-    "rating": "4.3",
-    "numReviews": 451,
+    "rating": "4.8",
+    "numReviews": 100,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1915,12 +1915,12 @@ export const mockProducts = [
     "price": 800,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/ExtraVirginOliveOil/600/600"
       }
     ],
     "category": "Groceries",
-    "rating": "4.5",
-    "numReviews": 497,
+    "rating": "4.4",
+    "numReviews": 343,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1935,12 +1935,12 @@ export const mockProducts = [
     "price": 300,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/Quinoa500g/600/600"
       }
     ],
     "category": "Groceries",
-    "rating": "4.1",
-    "numReviews": 266,
+    "rating": "4.0",
+    "numReviews": 401,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1955,12 +1955,12 @@ export const mockProducts = [
     "price": 250,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/GreenTeaBags/600/600"
       }
     ],
     "category": "Groceries",
-    "rating": "4.9",
-    "numReviews": 286,
+    "rating": "4.4",
+    "numReviews": 262,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1975,12 +1975,12 @@ export const mockProducts = [
     "price": 450,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/OrganicHoney500g/600/600"
       }
     ],
     "category": "Groceries",
-    "rating": "4.0",
-    "numReviews": 330,
+    "rating": "4.7",
+    "numReviews": 334,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -1995,12 +1995,12 @@ export const mockProducts = [
     "price": 350,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/PeanutButterCrunchy/600/600"
       }
     ],
     "category": "Groceries",
-    "rating": "4.0",
-    "numReviews": 253,
+    "rating": "4.4",
+    "numReviews": 378,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -2015,12 +2015,12 @@ export const mockProducts = [
     "price": 200,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/RolledOats1kg/600/600"
       }
     ],
     "category": "Groceries",
-    "rating": "4.7",
-    "numReviews": 197,
+    "rating": "4.1",
+    "numReviews": 398,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -2035,12 +2035,12 @@ export const mockProducts = [
     "price": 850,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/BasmatiRice5kg/600/600"
       }
     ],
     "category": "Groceries",
     "rating": "4.2",
-    "numReviews": 132,
+    "numReviews": 27,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",
@@ -2055,12 +2055,12 @@ export const mockProducts = [
     "price": 180,
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80"
+        "url": "https://picsum.photos/seed/DarkChocolate70/600/600"
       }
     ],
     "category": "Groceries",
-    "rating": "4.1",
-    "numReviews": 444,
+    "rating": "4.7",
+    "numReviews": 491,
     "description": "This is a premium product in the Groceries category. Built with high quality materials and designed to provide an excellent experience.",
     "features": [
       "High durability",

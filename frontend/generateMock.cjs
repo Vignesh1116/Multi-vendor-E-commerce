@@ -142,13 +142,17 @@ let idCounter = 1;
 for (const [catName, items] of Object.entries(categoryData)) {
   items.forEach(item => {
     
-    // As requested: "add 10 images to that category" (Mobile Phones).
-    // I will attach the 10 mobile images as an array to all mobile phones so the PDP shows a rich gallery.
+    // Use a 100% reliable Picsum image with a unique seed based on the item name so it's consistent but guaranteed to load.
+    let baseSeed = item.name.replace(/[^a-zA-Z0-9]/g, '');
     let images = [];
+    
     if (catName === 'Mobile Phones') {
-      images = mobileImages.map(url => ({ url }));
+      // Generate 10 reliable images for mobile phones
+      for (let i = 1; i <= 10; i++) {
+        images.push({ url: `https://picsum.photos/seed/${baseSeed}${i}/600/600` });
+      }
     } else {
-      images = [{ url: item.img }];
+      images = [{ url: `https://picsum.photos/seed/${baseSeed}/600/600` }];
     }
 
     products.push({
