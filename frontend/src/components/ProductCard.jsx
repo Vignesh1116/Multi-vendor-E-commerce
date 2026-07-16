@@ -18,7 +18,7 @@ const ProductCard = ({ product }) => {
           className="w-full h-full object-cover transform group-hover:scale-105 transition duration-500"
         />
         <div className="absolute top-4 right-4 bg-white/80 backdrop-blur-md px-3 py-1 rounded-full text-sm font-bold text-gray-900 shadow-sm">
-          ${product.price.toFixed(2)}
+          ₹{product.price.toFixed(2)}
         </div>
       </div>
       

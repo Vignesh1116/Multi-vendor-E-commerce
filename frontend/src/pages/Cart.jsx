@@ -60,7 +60,7 @@ const Cart = () => {
                       <div>
                         <div className="flex justify-between text-base font-medium text-gray-900">
                           <h3 className="line-clamp-2 pr-4">{cartItem.name}</h3>
-                          <p className="ml-4">${(cartItem.price * cartItem.cartQuantity).toFixed(2)}</p>
+                          <p className="ml-4">₹{(cartItem.price * cartItem.cartQuantity).toFixed(2)}</p>
                         </div>
                         <p className="mt-1 text-sm text-gray-500">{cartItem.category}</p>
                       </div>
@@ -106,19 +106,19 @@ const Cart = () => {
                 <dl className="-my-4 text-sm divide-y divide-gray-200">
                   <div className="py-4 flex items-center justify-between">
                     <dt className="text-gray-600">Subtotal ({cart.cartTotalQuantity} items)</dt>
-                    <dd className="font-medium text-gray-900">${cart.cartTotalAmount.toFixed(2)}</dd>
+                    <dd className="font-medium text-gray-900">₹{cart.cartTotalAmount.toFixed(2)}</dd>
                   </div>
                   <div className="py-4 flex items-center justify-between">
                     <dt className="text-gray-600">Shipping estimate</dt>
-                    <dd className="font-medium text-gray-900">$5.00</dd>
+                    <dd className="font-medium text-gray-900">₹50.00</dd>
                   </div>
                   <div className="py-4 flex items-center justify-between">
                     <dt className="text-gray-600">Tax estimate</dt>
-                    <dd className="font-medium text-gray-900">$8.32</dd>
+                    <dd className="font-medium text-gray-900">₹80.00</dd>
                   </div>
                   <div className="py-4 flex items-center justify-between">
                     <dt className="text-base font-bold text-gray-900">Order total</dt>
-                    <dd className="text-base font-bold text-indigo-600">${(cart.cartTotalAmount + 5.00 + 8.32).toFixed(2)}</dd>
+                    <dd className="text-base font-bold text-indigo-600">₹{(cart.cartTotalAmount + 50.00 + 80.00).toFixed(2)}</dd>
                   </div>
                 </dl>
               </div>
